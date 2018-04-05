@@ -17,6 +17,8 @@ kipi is a Python script. To run kipi you also need to install the following:
 * Removing packages
 * Where to find packages
 
+See [How Tos For Users](https://github.com/bobc/kicad-getlibs/wiki/How-Tos-For-Users)
+
 ## How Tos for Content Publishers
 * Overview
 * Creating content
