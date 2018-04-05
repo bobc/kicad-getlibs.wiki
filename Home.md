@@ -8,6 +8,8 @@ kipi is a Python script. To run kipi you also need to install the following:
 * Python
 * git [optional]
 
+To install or update packages kipi requires network access
+
 ## How Tos For Users
 
 * How to install kipi
