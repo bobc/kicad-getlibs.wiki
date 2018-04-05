@@ -28,6 +28,8 @@ See [How Tos For Users](https://github.com/bobc/kicad-getlibs/wiki/How-Tos-For-U
 * Tools for creating package files
 * Publishing package files
 
+See [How Tos For Content Publishers](https://github.com/bobc/kicad-getlibs/wiki/How-Tos-For-Content-Publishers)
+
 ## Internals
 * The local store
 * content types and how they are handled
