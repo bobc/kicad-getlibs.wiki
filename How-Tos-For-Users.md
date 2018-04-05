@@ -5,6 +5,11 @@
 3. Install kipi
    * open a command or terminal window
    * type "`pip install kipi`"
+4. Before using kipi, you must configure a local data cache directory. kipi uses the data cache to store and unzip zip files, and to store cloned git repositories.
+5. Configure kipi using the `--config` command and specify a directory that your user has write access to. The data cache must not be in a temporary location, the data needs to be present for KiCad to access it.
+  * [Windows] e.g. `kipi --config c:\kicad_data`
+  * [Unix] e.g. `kipi --config ~\kicad_data`
+  * [MacOS] e.g. `kipi --config ~\kicad_data`
 
 # Using kipi
 1. Open a command or terminal window
