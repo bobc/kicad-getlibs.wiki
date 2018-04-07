@@ -1,15 +1,18 @@
 # How To Install kipi
 
-1. Install Python 2.7 if not already installed. [download](https://www.python.org/downloads/)
-2. Install git. git is useful because many data providers use git to publish content. [download](https://git-scm.com/downloads)
+1. Install Python 2.7 if not already installed. [Download Python](https://www.python.org/downloads/)
+2. Install git. git is useful because many data providers use git to publish content. [Download git](https://git-scm.com/downloads)
 3. Install kipi
    * open a command or terminal window
    * type "`pip install kipi`"
 4. Before using kipi, you must configure a local data cache directory. kipi uses the data cache to store and unzip zip files, and to store cloned git repositories.
-5. Configure kipi using the `--config` command and specify a directory that your user has write access to. The data cache must not be in a temporary location, the data needs to be present for KiCad to access it.
-  * [Windows] e.g. `kipi --config c:\kicad_data`
-  * [Unix] e.g. `kipi --config ~\kicad_data`
-  * [MacOS] e.g. `kipi --config ~\kicad_data`
+5. Configure kipi using the `--config` command and specify a directory that your user has write access to. The data cache must not be in a temporary location, the data needs to be present for KiCad to access it. e.g.
+    * [Windows] `kipi --config c:\kicad_data`
+    * [Unix]  `kipi --config ~\kicad_data`
+    * [MacOS]  `kipi --config ~\kicad_data`
+6. *NB* If you have data installed in KiCad that was not installed with kipi, for example symbols or footprints that were installed with KiCad, then kipi cannot update or
+remove it. If the already installed data will conflict with kipi data packages, you must remove this data before installing with kipi. e.g. if you have symbols or footprints
+already installed, then you must remove these manually in KiCad.
 
 # Using kipi
 1. Open a command or terminal window
